@@ -1,0 +1,27 @@
+:root {
+	--bg: #f6efe0;
+	--card: #fffaf0;
+	--text: #3b2f1c;
+	--muted: #7a6a4d;
+	--gold: #9a6f1c;
+	--border: #e4d3a8;
+	--shadow: 0 8px 24px rgba(143, 106, 31, 0.14);
+}
+
+body {
+	min-height: 100vh;
+	margin: 0;
+	padding: 40px 48px;
+	background: var(--bg);
+	color: var(--text);
+	font-family: system-ui, sans-serif;
+}
+
+h1,
+h2 {
+	margin: 0;
+	font-family: Georgia, serif;
+}
+p {
+	margin: 0;
+}
